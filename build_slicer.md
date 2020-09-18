@@ -1,4 +1,4 @@
-# Linux Mint 18.3编译Slicer 20180327
+# Linux Mint 18.3 build Slicer 20180327
 ## Fresh installed Linux Mint 18.3 (Based on Ubuntu 16.04 LTS)
 ## Common Pre-requisites
 ```bash
@@ -24,7 +24,6 @@ alias cm='ccmake ..'
 ```bash
 sudo apt-get install qt-sdk
 ```
-**如果这里用了系统的Qt4，下面cmake Slicer的时候用`DSlicer_USE_SYSTEM_QT:BOOL=1`选项**
 
 
 ## Now Slicer
@@ -36,7 +35,6 @@ cd Slicer
 ``` 
 ### Cmake Slicer
 * Cmake configure
-*  * 如果用系统安装的Qt4
 ```bash
     mkdir Slicer-SB
     cd Slicer-SB
