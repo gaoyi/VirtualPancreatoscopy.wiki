@@ -36,9 +36,9 @@ cd Slicer
 ### Cmake Slicer
 * Cmake configure
 ```bash
-    mkdir Slicer-SB
-    cd Slicer-SB
-    ccmake -DCMAKE_BUILD_TYPE:STRING=Release -DSlicer_USE_SYSTEM_QT:BOOL=1 ../Slicer
+mkdir Slicer-SB
+cd Slicer-SB
+ccmake -DCMAKE_BUILD_TYPE:STRING=Release -DSlicer_USE_SYSTEM_QT:BOOL=1 ../Slicer
 ```
 
 ### Build
